@@ -33,7 +33,7 @@ BATCH_SIZE = 128
 #   "ghost"  = GhostNet-style bottlenecks (winner), "resnet" = previous Mini-ResNet.
 ARCH = "ghost"
 # Input resolution. ghost: 64 (or 96: same weights count, a max-pool after the stem). resnet: 16/32/64/128.
-RES = 64
+RES = 96
 SEED = 1
 # Train augmentation:
 #   "gpu_strong" = batch augmentation on the GPU used in the ablation (affine zoom/rotation/aspect, colour,
@@ -42,7 +42,7 @@ SEED = 1
 AUG_MODE = "gpu_strong"
 STRONG_AUG = AUG_MODE != "torchvision_base"
 KERNEL_SIZE = 3
-EPOCH_NUM = 600   # ablation: 600 beat 300 epochs (+1.6 clean val, +2.7 on distorted val)
+EPOCH_NUM = 1200   # ablation: 600 beat 300 epochs (+1.6 clean val, +2.7 on distorted val)
 CLASSES = ["apple","avocado","banana","cherry","kiwi","mango","orange","pineapple","strawberry","watermelon"]
 USE_GPU = True
 LR = 6e-3          # ablation setting (the Mini-ResNet used 1e-3)
