@@ -29,7 +29,6 @@ import hashlib
 TRAIN_DATA_DIR = "dataset/train/"
 VAL_DATA_DIR = "dataset/val/"
 BATCH_SIZE = 128
-# Architecture, chosen by an ablation of 22 designs under 10k parameters:
 #   "ghost"  = GhostNet-style bottlenecks (winner), "resnet" = previous Mini-ResNet.
 ARCH = "ghost"
 # Input resolution. ghost: 64 (or 96: same weights count, a max-pool after the stem). resnet: 16/32/64/128.
@@ -60,7 +59,7 @@ EMA_DECAY = 0.99
 # NOT fitted on it (K-fold out-of-fold), so the teacher has not memorised it. Built automatically by
 # build_teacher_logits() and cached in TEACHER_FILE. The teacher is only used for training and does not count
 # towards the 10k parameter budget (check the challenge rules allow a pretrained teacher).
-DISTILL = True
+DISTILL = False
 TEACHER_FILE = "teacher_logits.pt"
 TEACHER_BACKBONE = "convnext_tiny"   # torchvision ImageNet weights, downloaded on first use
 TEACHER_RES = 224
