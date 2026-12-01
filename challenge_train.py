@@ -41,7 +41,7 @@ SEED = 1
 AUG_MODE = "gpu_strong"
 STRONG_AUG = AUG_MODE != "torchvision_base"
 KERNEL_SIZE = 3
-EPOCH_NUM = 1200   # ablation: 600 beat 300 epochs (+1.6 clean val, +2.7 on distorted val)
+EPOCH_NUM = 1600   # ablation: 600 beat 300 epochs (+1.6 clean val, +2.7 on distorted val)
 CLASSES = ["apple","avocado","banana","cherry","kiwi","mango","orange","pineapple","strawberry","watermelon"]
 USE_GPU = True
 LR = 6e-3          # ablation setting (the Mini-ResNet used 1e-3)
