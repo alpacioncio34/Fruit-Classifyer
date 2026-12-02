@@ -250,7 +250,7 @@ class Head(torch.nn.Module):
 
 class GhostNet(torch.nn.Sequential):
     '''
-        ARCHITECTURE CHOSEN BY THE ABLATION: tiny GhostNet (9626 parameters).
+        ARCHITECTURE: tiny GhostNet (9626 parameters).
 
         Inverted-bottleneck design: cheap depthwise convolutions carry the spatial work, so the parameters go
         into more channels and more blocks than a ResNet of the same size can afford.
